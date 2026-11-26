@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-🙋🏻‍♂Hi ! My name is Samuel and I'm a 24 years old Data Scientist from Paris
+🙋🏻‍♂Hi ! My name is Samuel and I'm a 25 years old AI Engineer from Paris
 
 👨🏻‍💻 Currently working at [Ayvens](https://www.aldautomotive.fr/decouvrez-ald-automotive/ayvens)
 
